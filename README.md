@@ -18,7 +18,7 @@ Slides are posted after each class meeting.
 | 9 | 02 Nov | Infrastructure | [`WK09_Infrastructure.pdf`](./WK09_Infrastructure.pdf) |
 | 10 | 09 Nov | The Legacy of Slavery | [`MOD_RecordLinkage.pdf`](./MOD_RecordLinkage.pdf)<br>[`WK10_LegacySlavery.pdf`](./WK10_LegacySlavery.pdf) |
 | 11 | 16 Nov | The Great Depression | [`WK11_GreatDepression.pdf`](./WK11_GreatDepression.pdf) |
-| 12 | 23 Nov | Recent Developments | — |
+| 12 | 23 Nov | Recent Developments | [`WK12_RecentDevelopments.pdf`](./WK12_RecentDevelopments.pdf) |
 | 13 | 30 Nov | Student Paper Presentations | — |
 | 14 | 07 Dec | Student Paper Presentations | — |
 
