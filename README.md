@@ -25,6 +25,7 @@ Slides are posted after each class meeting.
 ## Handouts
 
 - [Oral midterm study guide](./Midterm_Guide_Fall26.pdf)
+- [Oral final study guide](./Final_Guide_Fall26.pdf)
 
 Final oral exams: Monday 14 December, 4:30–7:15 PM.
 
